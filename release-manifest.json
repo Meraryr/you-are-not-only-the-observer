@@ -44,8 +44,8 @@
     },
     {
       "path": "template.html",
-      "bytes": 8161,
-      "sha256": "a4e1aa95deffe09b5cf0170484d765f3f184908cc94184669f1e54f7a9535609"
+      "bytes": 9460,
+      "sha256": "b51cbf4210b7d8bc0bde381db0089e4674f215fdcec0c2f95e8ded82d61dfc3a"
     },
     {
       "path": "verify.py",
@@ -105,6 +105,11 @@
       "sha256": "b2b44bfe2ea2bce997e6720450c57817f40342699327e8e001e07693106255c9"
     },
     {
+      "path": "docs/assets/og-cover.jpg",
+      "bytes": 75099,
+      "sha256": "788d87e98692a44c8319c113a2883565843b30850b7034a73a1588cbb4b47ab9"
+    },
+    {
       "path": "docs/assets/reading.woff",
       "bytes": 54364,
       "sha256": "3bf0fec4117da0f8cc37042a44dc18be9181047fe79c35063a61285aca1f0976"
@@ -131,28 +136,28 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 18059,
-      "sha256": "1f1a69535482f2fd96e27b78a42047831870e620648e28bd65a96b6f856b50ef"
+      "bytes": 19358,
+      "sha256": "1f71b942c35faef5811f14d2c65fe021192231ec5215c7c5dd2b39548be0d597"
     },
     {
       "path": "docs/journey.css",
-      "bytes": 9279,
-      "sha256": "534a556be81d6da321c13bef9b3951dba20b9cece15dd4ee59f6924ec080e8ff"
+      "bytes": 10262,
+      "sha256": "f0abf013038ad8a1d93a6bcca5e546383e9ade9c3837502f6a80c66e3275b653"
     },
     {
       "path": "docs/journey.js",
-      "bytes": 2820,
-      "sha256": "da0db0e5b80fab9402b4e091b3074622ad45c42087d8c1674b6661f20d801892"
+      "bytes": 3454,
+      "sha256": "4b8a37a83da190526493d8e957137b96edb58be2304c0a56ffe40ddc4a5c3f5f"
     },
     {
       "path": "docs/script.js",
-      "bytes": 2259,
-      "sha256": "cc2ac7f339a47c8648781565d8182ba9690868e84d779d21010906c431d87d7c"
+      "bytes": 2355,
+      "sha256": "1db32df69a89fc02536e711bcbadf09a78902be65166cdca87978af5d94cf4c3"
     },
     {
       "path": "docs/styles.css",
-      "bytes": 7766,
-      "sha256": "c082b2db7681542458f9131af4ed6512f998df19c4bd6f3d630766969c34437b"
+      "bytes": 8226,
+      "sha256": "f35c7eec7e1aabd86e98e51639401daaa3ce1c88a1c01f546e35b6eb588f3780"
     }
   ]
 }

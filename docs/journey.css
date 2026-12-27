@@ -28,11 +28,23 @@
   background: var(--world-plate) center / cover no-repeat;
   opacity: calc(1 - var(--attention, 0));
   filter: blur(11px) brightness(.68);
+  -webkit-mask-image: radial-gradient(ellipse 14% 18% at 51% 24%, #000 36%, transparent 100%);
   mask-image: radial-gradient(ellipse 14% 18% at 51% 24%, #000 36%, transparent 100%);
 }
 [data-world="umwelt"] .world-recess {
   filter: blur(14px) brightness(.61);
+  -webkit-mask-image: radial-gradient(ellipse 25% 48% at 100% 72%, #000 48%, transparent 100%);
   mask-image: radial-gradient(ellipse 25% 48% at 100% 72%, #000 48%, transparent 100%);
+}
+[data-world="decay"] .world-recess {
+  filter: blur(9px) brightness(.64);
+  -webkit-mask-image: radial-gradient(ellipse 20% 34% at 81% 52%, #000 42%, transparent 100%);
+  mask-image: radial-gradient(ellipse 20% 34% at 81% 52%, #000 42%, transparent 100%);
+}
+[data-world="ocean"] .world-recess {
+  filter: blur(8px) brightness(.58);
+  -webkit-mask-image: radial-gradient(ellipse 30% 32% at 72% 48%, #000 40%, transparent 100%);
+  mask-image: radial-gradient(ellipse 30% 32% at 72% 48%, #000 40%, transparent 100%);
 }
 .world-veil {
   background:
@@ -144,6 +156,13 @@
   .world-layer .world-veil {
     background:
       linear-gradient(0deg, var(--world-ground, #11140e) 0%, var(--world-ground, #11140e) 39%, #0a0d0a54 56%, transparent 70%);
+  }
+  .world-layer[data-world="decay"] .world-veil {
+    background:
+      linear-gradient(0deg, #140f0bf5 0%, #140f0be8 48%, #140f0bc2 72%, #140f0b70 90%, #140f0b45 100%);
+  }
+  #decay .chapter-copy {
+    text-shadow: 0 1px 6px #070503, 0 2px 16px #070503, 0 0 26px #070503;
   }
   .chapter { padding-top: 52svh; }
   .chapter-copy [data-source="42"] { margin-top: 39svh; }

@@ -46,6 +46,18 @@ a:hover { text-decoration-thickness: 2px; }
   font: 600 .9rem var(--interface);
 }
 .skip:focus { transform: none; }
+.reading-line {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 1.5px;
+  width: 0;
+  z-index: 6;
+  pointer-events: none;
+  background: var(--line-accent, var(--gold));
+  opacity: .72;
+  transition: background-color .6s ease;
+}
 .sr-only {
   position: absolute;
   width: 1px;
@@ -93,11 +105,13 @@ a:hover { text-decoration-thickness: 2px; }
 .foreground {
   opacity: calc(var(--focus) * .66);
   filter: blur(4px) brightness(.95);
+  -webkit-mask-image: radial-gradient(ellipse 24% 32% at 71% 44%, transparent 43%, #000 92%);
   mask-image: radial-gradient(ellipse 24% 32% at 71% 44%, transparent 43%, #000 92%);
 }
 .recess {
   opacity: calc(1 - var(--focus));
   filter: blur(31px) brightness(.65);
+  -webkit-mask-image: radial-gradient(ellipse 16% 22% at 71% 44%, #000 66%, transparent 100%);
   mask-image: radial-gradient(ellipse 16% 22% at 71% 44%, #000 66%, transparent 100%);
 }
 .scene-shade {
@@ -207,8 +221,8 @@ h1 span { display: block; color: #f1d9ad; }
   text-shadow: 0 2px 14px #080907;
 }
 .recognition {
-  padding: 16svh var(--gutter) 15svh;
-  background: linear-gradient(0deg, #10110be8, #10110b89 77%, transparent);
+  padding: 16svh var(--gutter) 18svh;
+  background: linear-gradient(180deg, transparent 0%, #10110bb0 22%, #10110bd8 62%, #10110b85 84%, transparent 100%);
 }
 .recognition p {
   font: 400 clamp(1.21rem, 1.85vw, 1.56rem)/1.53 var(--reading);
