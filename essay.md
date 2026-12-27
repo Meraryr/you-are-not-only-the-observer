@@ -96,7 +96,7 @@ And none of it requires your awareness.
 
 You came to admire the forest.
 
-**But the forest was never merely scenery.**
+**The forest was never scenery.**
 
 ---
 
@@ -112,7 +112,7 @@ To you, it may seem like something the forest has lost. To the fungi growing thr
 
 The same decay that dismantles one living structure can create opportunities for countless others.
 
-In complex-systems biology, such patterns can emerge through interactions among organisms responding to local conditions. Fungi release enzymes that break down organic material. Nutrients move through soil and living tissues. Other organisms respond to the changing availability of resources.
+Patterns like these emerge from local interactions among organisms responding to shifting conditions. Fungi release enzymes that break down organic material. Nutrients move through soil and living tissues. Other organisms respond to the changing availability of resources.
 
 There is no central coordinator deciding what should live, what should die, or what should grow in its place.
 
@@ -144,7 +144,7 @@ And in a sense, it does.
 
 Some microscopic marine organisms, called dinoflagellates, produce flashes of light when disturbed. In certain species, these flashes help defend against organisms that feed on them.
 
-But researchers discovered something stranger.
+The interaction reaches one step further.
 
 When tiny grazing crustaceans called copepods encountered flashing dinoflagellates, they made sudden escape movements. Those movements disturbed the surrounding water, making the grazers easier for another predator to detect.
 

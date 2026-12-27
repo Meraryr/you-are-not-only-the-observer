@@ -29,8 +29,8 @@
     },
     {
       "path": "essay.md",
-      "bytes": 6657,
-      "sha256": "c1ecdf3e963600c8af6209672c1f76d3aad40316cd7fd4fa8ed046c0dc6b5313"
+      "bytes": 6621,
+      "sha256": "293ff6aa059f6cd721c0a44c56622e8faf4e5bc9c45b6c14472c1f91dcd350c7"
     },
     {
       "path": "release_manifest.py",
@@ -39,8 +39,8 @@
     },
     {
       "path": "source-integrity.json",
-      "bytes": 139,
-      "sha256": "e64163ad90e531e1a728e18906b9b8fe85db95db1848bbf28f8a0de936bf0d6e"
+      "bytes": 147,
+      "sha256": "987ebc48b912a6e78131aaaeb4ca86cd6ffcae71f078c940205fc72530ce520d"
     },
     {
       "path": "template.html",
@@ -131,8 +131,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 18095,
-      "sha256": "30206dd1803e23d7ceaa2bf4b14b1ec0aabe4a8c2ab57eab593aaee752ca00f7"
+      "bytes": 18059,
+      "sha256": "1f1a69535482f2fd96e27b78a42047831870e620648e28bd65a96b6f856b50ef"
     },
     {
       "path": "docs/journey.css",
