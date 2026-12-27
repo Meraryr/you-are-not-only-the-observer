@@ -164,6 +164,12 @@
   #decay .chapter-copy {
     text-shadow: 0 1px 6px #070503, 0 2px 16px #070503, 0 0 26px #070503;
   }
+  #decay .chapter-lead {
+    padding: .35em .65em;
+    margin-inline: -.65em;
+    background: radial-gradient(ellipse 92% 82% at 46% 50%, #140f0bc2 0%, #140f0b6e 56%, transparent 100%);
+    text-shadow: 0 1px 6px #070503, 0 2px 18px #070503, 0 0 30px #070503;
+  }
   .chapter { padding-top: 52svh; }
   .chapter-copy [data-source="42"] { margin-top: 39svh; }
   .chapter-copy [data-source="53"] { margin-top: 32svh; }
