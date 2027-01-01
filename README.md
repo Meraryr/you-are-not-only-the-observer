@@ -1,5 +1,7 @@
 # You Are Not Only the Observer
 
+**[Read the essay →](https://meraryr.github.io/you-are-not-only-the-observer/)**
+
 An illustrated essay by Merary Rodríguez.
 
 ## Maintain and preview
